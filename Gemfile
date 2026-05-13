@@ -44,6 +44,6 @@ end
 
 
 
-gem "graphql", "~> 2.5"
+gem "graphql", "~> 2.6"
 
 gem "jwt", "~> 3.1"
